@@ -6,6 +6,7 @@
         <title>Literary</title>
         <link rel="stylesheet" href="css/style.css">
     </head>
+    
 
     <body class="lit-body">
         
@@ -83,7 +84,11 @@
                     A collection of literary works, creative expressions,
                     and stories from the CISC community.
                 </p>
-                <img src="images/litbg1.jpg" alt="An image with hands almost connected.">
+
+                <div class="lit-hero-footer">
+                    <span class = "hero-left"> A COLLECTION OF CISC WRITING</span>
+                    <span class = "hero-right">2026 EDITION</span>
+                </div>
             </section>
 
             <section class="featured-lit">
@@ -95,7 +100,7 @@
                     <span>FEATURED WORK · SHORT STORY</span>
                     <h2>Tabi-Tabi Po, May Itatapon Lang</h2>
                     <p class="credits">Writer: James Patrick Rotia · Cartoon: Ethan Campomanes · Layout: Ivn Knt</p>
-                    <a href="##" class="read-lit">READ FEATURED WORK</a>
+                    <a href="#reading-area" class="read-lit" data-story="featured">READ FEATURED WORK</a>
                 </div>
             </section>
 
@@ -105,14 +110,14 @@
                     <h2>Explore Other Literary Works</h2>
 
                     <div class="collect-grid">
-                        <div class="collection">
+                        <div class="collection" data-story="01">
                             <span class="number">01</span>
                             <h3>What Kalayo Keeps</h3>
                             <span>Horror · Short Story</span>
                             <p class="credits">By Marchella Guilaran</p>
                         </div>
                     
-                        <div class="collection">
+                        <div class="collection" data-story="02">
                             <span class="number">02</span>
                             <h3>Puzzle</h3>
                             <span>Psychological Horror · Short Story</span>
@@ -120,21 +125,21 @@
                         </div>
 
 
-                        <div class="collection">
+                        <div class="collection" data-story="03">
                             <span class="number">03</span>
                             <h3>The Weight We Couldn't Hold</h3>
                             <span>Poetry · Tribute</span>
                             <p class="credits">By Ricky</p>
                         </div>
 
-                        <div class="collection">
+                        <div class="collection" data-story="04">
                             <span class="number">04</span>
                             <h3>Wounded: To Each Their Own</h3>
                             <span>Poetry · Mental Health and Emotional Resilience</span>
                             <p class="credits">By echoe.</p>
                         </div>
 
-                        <div class="collection">
+                        <div class="collection" data-story="05">
                             <span class="number">05</span>
                             <h3>August, Honey, You Were Mine</h3>
                             <span>Reflective Prose · Nostalgia</span>
@@ -142,28 +147,28 @@
                         </div>
 
 
-                        <div class="collection">
+                        <div class="collection" data-story="06">
                             <span class="number">06</span>
                             <h3>Kayumangging Bagani</h3>
                             <span>Poetry · Social Commentary</span>
                             <p class="credits">By max.</p>
                         </div>
 
-                        <div class="collection">
+                        <div class="collection" data-story="07">
                             <span class="number">07</span>
                             <h3>Jejune Lover: Achingly Dull, But Truly Yours.</h3>
                             <span>Free Verse · Love and Relationships</span>
                             <p class="credits">By max.</p>
                         </div>
 
-                        <div class="collection">
+                        <div class="collection" data-story="08">
                             <span class="number">08</span>
                             <h3>Alas Dos, Alas Sais</h3>
                             <span>Flash Fiction · Slice of Life</span>
                             <p class="credits">By pen.</p>
                         </div>
 
-                        <div class="collection">
+                        <div class="collection" data-story="09">
                             <span class="number">09</span>
                             <h3>No Longer Us</h3>
                             <span>Free Verse · Heartbreak and Loss</span>
@@ -175,10 +180,13 @@
 
                 </div>
 
-                <div class="reading-area">
-                    <h1 class="read-title">Now Reading</h1>
-
-
+                <div class="reading-area" id="reading-area">
+                    <span class="read-title">Now Reading</span>
+                    <h2 id="reader-heading">Tabi-Tabi Po, May Itatapon Lang</h2>
+                    <p id="reader-meta" class="credits">Featured Work · Short Story · By James Patrick Rotia</p>
+                    <div id="reader-body">
+                        <p>Select a work from the archive or click "Read Featured Work" to begin reading.</p>
+                    </div>
                 </div>
 
 
@@ -290,5 +298,7 @@
 
             
         </footer>
+        <script src="script.js"></script>
     </body>
+    
 </html>
