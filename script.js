@@ -8,7 +8,7 @@ const literaryWorks = {
             </p>
 
             <p>
-                “<em>Your time is running out. Face the misery of your fate.<em>”
+                “<em>Your time is running out. Face the misery of your fate.</em>”
             </p>
 
             <p>
@@ -57,7 +57,7 @@ const literaryWorks = {
 
             <p>
                 And all of a sudden, I hear a soft echo from afar: 
-                “<em> Tabi-tabi po, just passing through.<em>”
+                “<em>Tabi-tabi po, just passing through.</em>”
             </p>
 
             <p>
@@ -119,7 +119,7 @@ const literaryWorks = {
             </p>
 
             <p>
-                It began with a superstition. That climbing <em>MT.Kalayo<em> and making a wish at its summit 
+                It began with a superstition. That climbing <em>MT.Kalayo</em> and making a wish at its summit 
                 could influence the fate that awaited you. I had never been one to believe in 
                 such things. Yet, with my midterm grades hanging over my 
                 head like a sentence waiting to be delivered, I found myself drawn to the mountain.
@@ -168,7 +168,7 @@ const literaryWorks = {
             </p>
 
             <p>
-                “<em>Hinaot makapasar ko sa midterms.<em>”
+                “<em>Hinaot makapasar ko sa midterms.</em>”
             </p>
 
             <p>
@@ -304,9 +304,10 @@ const literaryWorks = {
 
             <p>
                 I was surprised. But before I could utter a word, the other me leaned toward the phone. She then whispered. 
+            </p>
 
             <p>
-                “<em>𝘈𝘮𝘱𝘪𝘯𝘨.<em>”
+                “<em>𝘈𝘮𝘱𝘪𝘯𝘨.</em>”
             </p>
 
             <p>
@@ -363,7 +364,7 @@ const literaryWorks = {
             </p>
 
             <p>
-                <em>"So tell me, are you certain you are the one who finished this story?" <em>
+                <em>"So tell me, are you certain you are the one who finished this story?" </em>
             </p>
         `
     },
@@ -373,37 +374,37 @@ const literaryWorks = {
         meta: "Psychological Horror · Short Story · By Pilosopong Pusa",
         body: `
             <p>
-                "<em>Tik. Tak. Tak. Tak. Tik.<em>"
+                "<em>Tik. Tak. Tak. Tak. Tik.</em>"
             </p>
 
             <p>
                 Napahawak na lang ako sa aking sentido habang nakatutok sa laptop. 
                 Ang ilaw na lang nito ang tanging nagliliwanag sa buong kwarto, kabilang ang digital clock sa aking tabi. 
-                Tila nagkaroon ng sariling ritmo ang aking mga daliri habang ang isip ko'y lumulutang kung saan-saan. <em>2:45<em>. 
+                Tila nagkaroon ng sariling ritmo ang aking mga daliri habang ang isip ko'y lumulutang kung saan-saan. <em>2:45</em>. 
                 Kailangan ko na talagang tapusin ang case study na 'to, o ako ang tatapusin nito.
             </p>
 
             <p>
-                Habang nag-scroll sa mga link, kakahanap ng mga <em>credible sources<em>, 
-                may nakita akong research paper na posibleng may kaugnayan sa <em>case study<em> na ginagawa ko.
+                Habang nag-scroll sa mga link, kakahanap ng mga <em>credible sources</em>, 
+                may nakita akong research paper na posibleng may kaugnayan sa <em>case study</em> na ginagawa ko.
             </p>
 
             <p>
-                <em>Cited by 506. 2022. 𝘏𝘮𝘮. Goods na'to.<em>
+                <em>Cited by 506. 2022. 𝘏𝘮𝘮. Goods na'to.</em>
             </p>
 
             <p>
-                <em>Click.<em>
+                <em>Click.</em>
             </p>
             
             <p>
-                Verify if your're human.
+                Verify if you're human.
                 Continue by completing this quick puzzle.
                 Begin puzzle
             </p>
 
             <p>
-                Nagdugtong ang aking mga kilay. <em>Paulit-ulit<em>?
+                Nagdugtong ang aking mga kilay. <em>Paulit-ulit</em>?
             </p>
 
             <p>
@@ -445,7 +446,7 @@ const literaryWorks = {
             
             <p>
                 Hindi ako makapaniwala sa nakikita ko. Sa loob ng maliliit na kahon, ipinapakita nito ang isang babaeng nakatutok sa kanyang 
-                𝘭𝘢𝘱𝘵𝘰𝘱 𝘴𝘢 𝘭𝘰𝘰𝘣 𝘯𝘨 𝘮𝘢𝘬𝘪𝘵𝘪𝘥 𝘢𝘵 𝘮𝘢𝘥𝘪𝘭𝘪𝘮 𝘯𝘢 𝘴𝘪𝘭𝘪𝘥. Isa-isang lumilitaw ang mukha ko sa iba’t ibang anggulo. Your story text for Puzzle goes here...
+                𝘭𝘢𝘱𝘵𝘰𝘱 𝘴𝘢 𝘭𝘰𝘰𝘣 𝘯𝘨 𝘮𝘢𝘬𝘪𝘵𝘪𝘥 𝘢𝘵 𝘮𝘢𝘥𝘪𝘭𝘪𝘮 𝘯𝘢 𝘴𝘪𝘭𝘪𝘥. Isa-isang lumilitaw ang mukha ko sa iba’t ibang anggulo.
             </p>
 
             <p>
@@ -470,7 +471,7 @@ const literaryWorks = {
 
             <p>
                 𝗖𝗹𝗶𝗰𝗸. 𝗔𝗹𝗹. 𝗛𝘂𝗺𝗮𝗻.
-                Ṋ̶̨̬̯̻̗̱̑̈́͜a̷̩̭̳͙̓͋͛̓̏̍̐̑̄͠ḵ̴̱͔̭̪͓͗̓̊̌̋́̓̒̍i̵̘̩̾͊̀k̷͖̠͖̫̯̣͙̤̞̯͋̐̂͆̑̉̈̌i̸̢̓͛̎͑͛͜͝ͅt̷͙̝͚̲͚̀̏̍͌̕a̷͉̼̅̂̇͆̾͗̒̋̋ ̷̡̱̻̻̗̽͊̿ķ̴̗͔̭̪̥̕ḁ̶̰̙̓̍̃ ̴̲̀͆͛͒̈́̄͆̑̀͘n̸̛̲̙̙̩͚̬̦̄̀̈́̔̓̍͘͜a̵̧̬̹̞͓̱͊̍̒̂̍̉̀̅̔̕m̶͔̄͊̔͂͆͐͜ī̷͚̹̣̜͍͓̒̀͋͆̆͘͝ǹ̶̼̫̖̤̞̻͒̾̇͑͐.̴̡̢̩͈͂̿̈́̈́̂̄͗͜ͅ
+                Ṋ̶̨̬̯̻̗̱̑̈́͜a̷̩̭̳͙̓͋͛̓̏̍̐̑̄͠ḵ̴̱͔̭̪͓͗̓̊̌̋́̓̒̍i̵̘̩̾͊̀k̷͖̠͖̫̯̣͙̤̞̯͋̐̂͆̑̉̈̌i̸̢̓͛̎͑͛͜͝ͅt̷͙̝͚̲͚̀̏̍͌̕a̷͉̼̅̂̇͆̾͗̒̋̋ ̷̡̱̻̻̗̽͊̿ķ̴̗͔̭̪̥̕ḁ̶̰̙̓̍̃ ̴̲̀͆͛͒̈́̄͆̑̀͘n̸̛̲̙̙̩͚̬̦̄̀̈́̔̓̍͘͜a̵̧̬̹̞͓̱͊̍̒̂̍̉̀̅̔̕m̶͔̄͊̔͂͆͐͜ī̷͚̹̣̜͍͓̒̀͋͆̆͘͝ǹ̶̼̫̖̤̞̻͒̾̇͑͐.̴̡̢̩͈͂̿̈́̈́̂̄͗͜ͅ
                 
             </p>
 
@@ -501,4 +502,487 @@ const literaryWorks = {
             
             
         `
+    },
+
+    "03": {
+        title: "The Weight We Couldn't Hold",
+        meta: "Poetry · Tribute · By Ricky",
+        body: `
+            <p>
+                In every stroke of your pen, in every click of the keys, <br>
+                There were nights of exhaustion you wished to simply tear away.<br>
+                Every single paper holds all of our fragile wishes,<br>
+                Where one loss, one mistake could bring you so much fear.
+            </p>
+            <p>
+                There has always been just another choice,<br>
+                Yet who takes all the blame for our demise?<br>
+                And when you'd take a little rest,<br>
+                You fear bringing one wrong person an undeserved test.
+            </p>
+            <p>
+                As you step into the room, the wind grazes and chills your heart,<br>
+                Bound by a license, a duty, and responsibility that reminds you of your part.<br>
+                Voices of 'why' echo through your ears, blaming you for their misery,<br>
+                Clashing against the worries of your own family, and your weary reality.
+            </p>
+            <p>
+                But what can it bring you, that in one mortal vessel,<br>
+                All this burden is yours to shoulder, a responsibility, to say the least?<br>
+                And in your waking hour, the sun shines through your pupils,<br>
+                Grieving under the pressure, whilst bringing hope for our future.
+            </p>
+            <p>
+                When taking the floor, you shed the armor of just a profession,<br>
+                Becoming a guardian, offering your protection.<br>
+                Where you tend to our chaotic minds, planting every patient seed.
+            </p>
+            <p>
+                You see the hidden tears we quickly wipe away,<br>
+                You notice the silence of those who usually have too much to say.<br>
+                You are the parent to a hundred souls, all wandering astray,<br>
+                Listening to our endless banter, being the guide when we lose our way.
+            </p>
+            <p>
+                So, for every hour you bled into pages we barely read,<br>
+                For every silent worry you carried so we could succeed,<br>
+                Thank you for lifting a weight that we were too young to hold,<br>
+                For molding our distorted minds into something brave and bold.
+            </p>
+            <p>
+                We may not say it upfront, wrapped in our own pride,<br>
+                But we see the sacrifices you so desperately try to hide.<br>
+                This is our messy, imperfect gratitude for all that you endure,<br>
+                For being the quiet anchor in our lives—steady, selfless, and pure.
+            </p>
+
+        `
+    },
+
+    "04": {
+        title: "Wounded: To Each Their Own",
+        meta: "Poetry · Mental Health and Emotional Resilience · By echoe.",
+        body: `
+            <p>
+                In every stroke of your pen, in every click of the keys,<br> 
+                There were nights of exhaustion you wished to simply tear away.<br>
+                Every single paper holds all of our fragile wishes,<br>
+                Where one loss, one mistake could bring you so much fear.
+            
+            </p>
+            <p>
+                There has always been just another choice,<br>
+                Yet who takes all the blame for our demise?<br>
+                And when you'd take a little rest,<br>
+                You fear bringing one wrong person an undeserved test.
+            </p>
+
+            <p>
+                As you step into the room, the wind grazes and chills your heart,<br>
+                Bound by a license, a duty, and responsibility that reminds you of your part.<br>
+                Voices of 'why' echo through your ears, blaming you for their misery,<br>
+                Clashing against the worries of your own family, and your weary reality.
+            </p>
+
+            <p>
+                But what can it bring you, that in one mortal vessel,<br>
+                All this burden is yours to shoulder, a responsibility, to say the least?<br>
+                And in your waking hour, the sun shines through your pupils,<br>
+                Grieving under the pressure, whilst bringing hope for our future.
+            </p>
+
+            <p>
+                When taking the floor, you shed the armor of just a profession,<br>
+                Becoming a guardian, offering your protection.<br>
+                These four walls turn into a home we've never asked for, but deeply need,<br>
+                Where you tend to our chaotic minds, planting every patient seed.
+            </p>
+
+            <p>
+                You see the hidden tears we quickly wipe away,<br>
+                You notice the silence of those who usually have too much to say.<br>
+                You are the parent to a hundred souls, all wandering astray,<br>
+                Listening to our endless banter, being the guide when we lose our way.
+            </p>
+
+            <p>
+                So, for every hour you bled into pages we barely read,<br>
+                For every silent worry you carried so we could succeed,<br>
+                Thank you for lifting a weight that we were too young to hold,<br>
+                For molding our distorted minds into something brave and bold.
+            </p>
+
+            <p>
+                We may not say it upfront, wrapped in our own pride,<br>
+                But we see the sacrifices you so desperately try to hide.<br>
+                This is our messy, imperfect gratitude for all that you endure,<br>
+                For being the quiet anchor in our lives—steady, selfless, and pure.
+
+            </p>
+
+            <p>
+                "𝐽𝑢𝑠𝑡 𝑏𝑒𝑐𝑎𝑢𝑠𝑒 𝑖𝑡 𝑠𝑡𝑜𝑝𝑝𝑒𝑑 𝑏𝑙𝑒𝑒𝑑𝑖𝑛𝑔 𝑑𝑜𝑒𝑠𝑛'𝑡 𝑚𝑒𝑎𝑛 𝑖𝑡 ℎ𝑒𝑎𝑙𝑒𝑑."
+            </p>
+        `
+    },
+
+    "05": {
+        title: "August, Honey, You Were Mine",
+        meta: "Reflective Prose · Nostalgia · By misty.",
+        body: `
+            <p>
+                You arrived softly, like a familiar song I never thought  I would forget. The days were generous to me back then.
+                Morning stretched into afternoons, afternoons lingered into evenings, 
+                and time seemed to wait until I was ready to let go.
+            </p>
+
+            <p>
+                I didn't know I was already losing you. Then September came—I barely noticed. The ember months 
+                feel like a promise—the beginning of something warm and something worth waiting for.
+            </p>
+
+            <p>
+                Christmas felt so far away, thinking that we still had time to be excited for it. 
+                But somewhere between growing up and growing busy, the months learned how to disappear.
+            </p>
+
+            <p>
+                College filled my hands with classes and deadlines, nights with ongoing tasks, and my mind with thoughts 
+                that refused to bury deep.
+
+            </p>
+
+            <p>
+                I always tell myself, 𝘵𝘩𝘦𝘳𝘦'𝘴 𝘴𝘵𝘪𝘭𝘭 𝘵𝘪𝘮𝘦. </p>
+
+            <p>
+                But September will become October, October will then slip into November, 
+                and before I could look up, December will eventually be standing at the door.
+            </p>
+
+            <p>
+                When did the ember months become something I had to notice only after they had passed? 
+                When did Christmas stop being something I waited for and become something I simply arrived at?
+            </p>
+
+            <p>
+                Perhaps growing up is not forgetting how to love Christmas. 
+                But perhaps it is being so busy trying to keep up with life that you fail to notice the seasons changing.
+
+            </p>
+
+            <p>
+                And now I think of you again, August. Of how slowly you used to pass. 
+                Of how I never thought I would miss a month until you became a memory.
+
+            </p>
+
+            <p>
+                You were mine once—or perhaps I only thought I had you. 
+                Because time was never mine to keep. It only stayed for me to believe it would.
+            </p>
+
+            <p>
+                𝘈𝘶𝘨𝘶𝘴𝘵, 𝘩𝘰𝘯𝘦𝘺, 𝘺𝘰𝘶 𝘸𝘦𝘳𝘦 𝘮𝘪𝘯𝘦.
+            </p>
+
+            <p>
+                And I wish I had known that while I was busy looking ahead,  
+                you were already becoming something I would look back on.
+            </p>
+
+
+        `
+    },
+
+    "06": {
+        title: "Kayumangging Bagani",
+        meta: "Poetry · Social Commentary · By max.",
+        body: `
+            <p>
+               𝘕𝘢𝘬𝘢𝘺𝘶𝘬𝘰 𝘴𝘢 𝘎𝘪𝘯𝘪𝘯𝘵𝘰𝘢𝘯𝘨 𝘓𝘶𝘱𝘢 𝘯𝘢 𝘐𝘯𝘪𝘴𝘢𝘯𝘨𝘭𝘢.
+            </p>
+
+            <p>
+               We celebrate this day to honor each Filipino who has made it possible to be untied from the shackles that bound us. 
+               These national heroes live in each person who serves our country—unnoticed or underappreciated. The hero who salutes and protects, 
+               the hero who wears scrubs and gloves, and of course, the hero who puts food on our plates. 
+            </p>
+
+            <p>
+               𝘑𝘶𝘢𝘯, 𝘵𝘪𝘯𝘢𝘯𝘨𝘨𝘢𝘭𝘢𝘯 𝘯𝘪𝘭𝘢 𝘯𝘨 𝘱𝘢𝘬𝘱𝘢𝘬 𝘢𝘯𝘨 𝘢𝘵𝘪𝘯𝘨 𝘮𝘨𝘢 𝘮𝘢𝘨𝘴𝘢𝘴𝘢𝘬𝘢; Itinakwil ang karapatang umani at mamuhay sa kanilang dalatan.
+            </p>
+
+            <p>
+               Isang pirma sa kontrata, Isang kamayan at ngiti sa harap ng kamera,  Indirektang paalam sa lupang kinagisnan.  
+               Ang kayumangging ginto natin kung saan sumalo ng bala ang ating mga bayani, 
+               Ipinamimigay na ba talaga ito sa mga banyaga? 
+            </p>
+
+            <p>
+               Our unsung heroes don't wear capes; naka-salakot sila—ang mga pantalon nila ay nakatupi sa may tuhod at maputik, 
+               pabango nila ang pawis at araw, at kimkim nila ang lupang 
+               ipinagtanggol ng mga mandirigmang ninuno. They bring life to the land where our national heroes have laid theirs.
+            </p>
+
+            <p>
+               Giit ng mga dayo ang mga pangakong hindi nakabigkas sa ating wika; 
+               ito na ang ginhawa at pag-asa—talaga ba? Juan, lahat ng nangarap para sa ating kalayaan ay 𝘬𝘢𝘬𝘶𝘭𝘢𝘺 𝘯𝘢𝘵𝘪𝘯.
+            </p>
+
+            <p>
+               Huwag kang maghintay sa banyagang bayani na sinasabi nila, 
+               Hindi dayuhan ang magpapalaya sa ating nakaposas na bukang-liwayway. 
+            </p>
+
+            <p>
+               Hindi 𝘥𝘢𝘵𝘢 𝘤𝘦𝘯𝘵𝘦𝘳𝘴 ang magpapaunlad sa ating komunidad.
+               At hindi makatarungan na ang mga kababayan natin na nasa aruhan ay maging bahagi ng 
+               makinarya sa mga mapang-abuso nilang gusali.
+            </p>
+
+            <p>
+               Kaya ngayong araw ng mga bayani, 
+               sana hindi 𝘴𝘦𝘯𝘴𝘪𝘭𝘺𝘰 ang halaga ng lupang atin.
+            </p>
+
+        `
+    },
+
+    "07": {
+        title: "Jejune Lover: Achingly Dull, But Truly Yours.",
+        meta: "Free Verse · Love and Relationships · By max.",
+        body: `
+            <p>
+                As these pixelated opinions <br>
+                redefine the bare minimum, <br>
+                Will I soon be called a 𝘫𝘦𝘫𝘶𝘯𝘦 𝘭𝘰𝘷𝘦𝘳?<br>
+                As you scroll through multiple posts online,<br>
+                Do each viewpoint change<br>
+                how you perceive your ideal relationship? <br>
+                How superficial will you become<br>
+                if you let the encounters of these faceless strangers<br>
+                be the visage of the perfect partner?<br>
+                Because their truths are not always the ones<br>
+                we see on this side of the screen.
+            </p>
+
+            <p>
+                Indeed, true love can be like the movies.<br>
+                But swayed by the charm of online romantic narratives,  <br>
+                Doesn’t it feel quite performative nowadays? <br>
+                If you met someone who didn’t live up<br>
+                to the person you’ve seen in televisions,<br>
+                Would you call them 𝘣𝘰𝘳𝘪𝘯𝘨? 𝘜𝘯𝘪𝘯𝘵𝘦𝘳𝘦𝘴𝘵𝘪𝘯𝘨?
+            </p>
+
+            <p>
+                But oh… 𝘰𝘩, 𝘥𝘢𝘳𝘭𝘪𝘯𝘨. <br>
+                What I would do to love you <br>
+                as 𝘥𝘶𝘭𝘭 as the furniture you deem 𝘭𝘪𝘧𝘦𝘭𝘦𝘴𝘴.<br>
+                I would wait for you like a table, <br>
+                unmoving and patient. <br>
+                I would serve you like a pillow, <br>
+                Always gentle with your thoughts. <br>
+                I would accompany you like a mug,<br>
+                Continuously listening to each<br>
+                breath you draw from those lips. <br>
+                I might seem 𝘱𝘳𝘰𝘴𝘢𝘪𝘤, <br>
+                Yet I hope you see that it's because as 𝘴𝘵𝘪𝘭𝘭 as I am, <br>
+                It's only because I adore you<br>
+                infinitely from where I 𝘴𝘵𝘢𝘯𝘥. 
+            </p>
+
+            <p>
+                Let me 𝘣𝘰𝘳𝘦 you into loving me. <br>
+                Find me interesting in the most unorthodox ways. <br>
+                On days where you find yourself 𝘫𝘦𝘫𝘶𝘯𝘦, <br>
+                I know I’d still see the likeness of the sun in you.
+            </p>
+
+            <p>
+                So, as 𝘮𝘶𝘯𝘥𝘢𝘯𝘦 as we might be, <br>
+                Let us love like real people do.<br>
+                As the simplest form of love <br>
+                may be the most enduring; <br>
+                there is no standard when you are loved <br>
+                in ways that make you feel the most <br>
+                even when you think you are less. <br>
+                Above all, there is nothing <br>
+                monotonous about being routinely,<br>
+                When it's me loving you habitually.
+            </p>
+        `
+    },
+
+    "08": {
+        title: "Alas Dos, Alas Sais",
+        meta: "Flash Fiction · Slice of Life · By pen.",
+        body: `
+            <p>
+                The drowsiness of two o’clock settles in your bones, clashing with the biting cold of early mornings. 
+                You look beyond the highway, trying to make out whether the headlights rushing in the dark will be your next ride. 
+            </p>
+
+            <p>
+                The bus crawls to a stop ten meters away, its hissing hydraulics beckoning you to come over. You break into an awkward sprint, 
+                one hand holding your bag of clothes, the other clutching your phone, while your backpack tugs on your shoulders. You find an empty seat just beside the window. 
+                You like the view, you reason, and the tinted windows could serve as another headrest if need be. 
+            </p>
+
+            <p>
+                “𝘈𝘴𝘢 𝘮𝘶𝘯𝘢𝘰𝘨?” the conductor asks, barely loud enough for you to hear. 
+                You respond, your eyes watching as he punches holes in your ticket and hands it to you.
+            </p>
+
+            <p>
+                You change positions, your legs sprawled in the gap of the seat ahead. You sink lazily in the leather seat, 
+                trying not to think of whatever grime and germs live in its fabric. You barely get to laze around like this, 
+                not when minor and major subjects flooded you with schoolwork. You decide to take a nap, right after sending a short message to your parents.
+            </p>
+
+            <p>
+                You wake up to the lazy halt of the bus. You stretch lightly, stealing a glance at the station’s name in passing. You stand up, your backpack slung again on your shoulders, hands holding your luggage. Your feet touch your town’s old concrete, 
+                the familiar smell of stagnant water and old sweat clinging to your nose. You break into a weary smile.
+            </p>
+
+            <p>
+                The tricycle drops you off in the familiar scenery of your childhood neighborhood. You lean on the family fence gate, putting your bag down for a quick stretch. You take in the old trees where you once climbed, smell the breakfast
+                being cooked in some neighbor’s kitchen, and listen to the chatter of the same old people sweeping their yards. 
+            </p>
+
+            <p>
+                You are greeted at home by your pet dog barking, its noise calling over your parents. 
+                They take your things, smile at you in the same old crescents of their lips, and usher you to the dining room. 
+            </p>
+
+            <p>
+                “𝘒𝘶𝘮𝘶𝘴𝘵𝘢 𝘢𝘯𝘨 𝘣𝘪𝘺𝘢𝘩𝘦, 𝘯𝘢𝘬?” 
+            </p>
+
+            <p>
+                The exhaustion walks out of your bones.
+            </p>
+
+            <p>
+                “𝘖𝘬 𝘭𝘢𝘯𝘨.”
+            </p>
+
+        `
+    },
+
+    "09": {
+        title: "No Longer Us",
+        meta: "Free Verse · Heartbreak and Loss · By misty.",
+        body: `
+            <p>
+                Could these falling droplets reverse time when our shadows still tangled as one? 
+            </p>
+
+            <p>
+                ‎How could I ever forget? <br>
+                The traces of our secret conversations still mark the quiet corners of our rendezvous. <br>
+                You ran up to me as if you were a gift the heavens sent straight into my arms. 
+            </p>
+
+            <p>
+                ‎We were perfect. <br>
+                We were a match made in heaven. 
+            </p>
+            
+            <p>
+                We were like swans dancing along the stream of the lake, careful with each stance we take.<br>
+                We were like cosmos in the sky, two pieces of a broken star finding its way back into each other's side.
+            </p>
+
+            <p>
+                ‎We were like a pair of shoes, worn differently, but meant to walk only when side by side. <br>
+                We were like hands, yours finding mine without hesitation, fitting in ways that felt too certain to be temporary.
+            </p>
+
+            <p>
+                ‎We were like wedding rings– oh, wedding rings?<br>
+                ‎Circles without end, promises shaped on something that's meant to last. <br>
+                ‎But whose hands were they meant for, if not ours? 
+            </p>
+
+            <p>
+                And somewhere along the quiet passing days, then I noticed– doors that once opened so easily are now closing without a sound. <br>
+                Conversations shortening into silence, even your presence no longer reaching as it used to.
+
+            </p>
+
+            <p>
+                ‎We were no longer the swans dancing along the stream.<br>
+                We were no longer the cosmos in the sky, finding their way back to each other.<br>
+                We were no longer the pair of shoes anymore, because one had already walked away.<br>
+                We were no longer the hands that found each other, no longer fitting in ways that once felt certain<br>
+                We held something that looked like eternity, but it was never meant to be worn by me.<br>
+                ‎And how could I ever forget? You were not mine to begin with.
+            </p>
+
+        `
     }
+};
+
+const readerHeading = document.getElementById("reader-heading");
+const readerMeta = document.getElementById("reader-meta");
+const readerBody = document.getElementById("reader-body");
+const archiveItems = document.querySelectorAll(".collection");
+const featuredBtn = document.querySelector(".read-lit");
+const progressFill = document.getElementById("reading-progress-fill");
+
+function updateReadingProgress() {
+    if (!progressFill || !readerBody) return;
+    const maxScroll = readerBody.scrollHeight - readerBody.clientHeight;
+    const percent = maxScroll > 0 ? (readerBody.scrollTop / maxScroll) * 100 : 0;
+    progressFill.style.width = `${percent}%`;
+}
+
+function loadStory(storyKey) {
+    const work = literaryWorks[storyKey];
+    if (!work) return;
+
+    readerHeading.textContent = work.title;
+    readerMeta.textContent = work.meta;
+    readerBody.innerHTML = work.body;
+    readerBody.scrollTop = 0;
+    updateReadingProgress();
+
+    archiveItems.forEach(item => {
+        item.classList.toggle("active", item.dataset.story === storyKey);
+    });
+}
+
+archiveItems.forEach(item => {
+    item.setAttribute("tabindex", "0");
+    item.setAttribute("role", "button");
+
+    item.addEventListener("click", () => {
+        loadStory(item.dataset.story);
+    });
+
+    item.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            loadStory(item.dataset.story);
+        }
+    });
+});
+
+if (featuredBtn) {
+    featuredBtn.addEventListener("click", (e) => {
+        e.preventDefault();
+        loadStory("featured");
+        const readingArea = document.getElementById("reading-area");
+        if (readingArea) {
+            readingArea.scrollIntoView({ behavior: "smooth" });
+        }
+    });
+}
+
+if (readerBody) {
+    readerBody.addEventListener("scroll", updateReadingProgress);
+}
+
+loadStory("featured");
