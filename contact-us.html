@@ -56,16 +56,15 @@
                     </nav>
 
                     <!--Search Button-->
-                    <form role="search" action="/search" method="GET" class="search-form">
+                    <form role="search" action="search.html" method="GET" class="search-form">
                         <input
-                        disabled
                         type="search"
                         name="q"
                         placeholder="Search articles,topics,keywords..."
                         aria-label="Search Site content"
                         
                         />
-                        <button type="submit" disabled>Search</button>
+                        <button type="submit">Search</button>
                     </form>
 
                 </div>
@@ -73,65 +72,37 @@
         </header>
 
 
-        <main class="ab-main">
+        <main class="cnt-main">
+            <div class="cnt-container">
 
-            <!--contact us-->
-            <section class="ab-card" id="contact-us">
-
-                <p class="ab-label">The Cipher Lens / Contact</p>
-                <h1>Get in Touch With Us.</h1>
-                <p class="ab-intro">
+                <!--contact us-->
+                <span>Get in Touch With Us. </span>
+                <p class="cnt-intro">
                     Have a story to share, a question to ask, or an inquiry for our
                     editorial team? We'd like to hear from you.
                 </p>
 
-                <hr>
-
-                <!--contact form -->
+                <!--contact form-->
                 <h2>Send Us a Message</h2>
 
-    
-                <form class="ab-form" action="mailto:thecipherlens@gmail.com" method="post" enctype="text/plain">
 
+                <form class="cnt-form" action="mailto:thecipherlens@gmail.com" method="post" enctype="text/plain">
                     <label for="name">Your name</label>
-                    <input type="text" id="name" name="name" placeholder="Your name" required>
+                    <input type="text" id="name" name="name" placeholder="Your full name" required>
 
                     <label for="email">Your email address</label>
-                    <input type="email" id="email" name="email" placeholder="Your email address" required>
+                    <input type="email" id="email" name="email" placeholder="youremail@example.com" required>
 
                     <label for="subject">Subject</label>
-                    <input type="text" id="subject" name="subject" placeholder="Subject">
+                    <input type="text" id="subject" name="subject" placeholder="Your message subject here">
 
                     <label for="message">Message</label>
                     <textarea id="message" name="message" rows="6" placeholder="Write your message..." required></textarea>
 
                     <button type="submit">Send Message</button>
                 </form>
-
-                <hr>
-
-                <!-- Contact information and social media -->
-                <div class="ab-two-col">
-
-                    <div class="ab-info">
-                        <h3>Email</h3>
-                        <p class="ab-small">Official publication email</p>
-                        <a href="mailto:thecipherlens@gmail.com">thecipherlens@gmail.com</a>
-                    </div>
-
-                    <div class="ab-info">
-                        <h3>Social Media</h3>
-                        <p class="ab-small">Follow The Cipher Lens</p>
-                        <ul>
-                            <li><a href="#facebook">Facebook</a></li>
-                            <li><a href="#instagram">Instagram</a></li>
-                            <li><a href="#tiktok">TikTok</a></li>
-                        </ul>
-                    </div>
-
-                </div>
-
-            </section>
+            
+            </div>
 
         </main>
 
